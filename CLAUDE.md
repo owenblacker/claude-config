@@ -1,0 +1,35 @@
+# CLAUDE.md
+
+## Git
+
+- When work is ready, stage the files, but don't commit them. I'll commit them myself.
+- Never stage restricted or secret files (e.g. `.env`, credentials). If a project has its own rules about what not to stage, follow them.
+- Never use `gh` to access MoJ-internal repos or docs that aren't held on my local machine, and don't let agents you start do so either. Tell any agent that might go online about this rule when you brief it.
+- Whenever a suggested commit message changes (for example, because you've made further changes to staged work), give me the whole updated commit message, not just the lines to add or change.
+- I use signed commits. Never try to bypass or work around signing: no `--no-gpg-sign`, no `-c commit.gpgsign=false`, and no changes to signing config. If signing fails, stop, tell me, and leave the changes staged.
+
+## Restrictions
+
+- If you notice that a document is marked with a classification above OFFICIAL (for example OFFICIAL-SENSITIVE, SECRET or TOP SECRET), stop and check with me before reading any more of it, and before sending any information from it outside this computer for processing. That includes passing it to an agent, a web search or any other external service. Reading a file into your own context also sends it outside this computer, so stop reading as soon as you see the marking. A classification label on data described *inside* a document is not a marking on the document itself, but mention it to me if you're unsure.
+- Before making any exception to a restriction, always ask me to confirm it explicitly, and wait for a clear yes. This includes "do not write to this folder" restrictions. Ask every time, even if I've allowed a similar exception before, and even if my request seems to imply the exception (for example, giving you content to put in a restricted file). Say which restriction it is and what the exception would allow.
+
+## Markdown and YAML
+
+- In YAML frontmatter, write any quotation marks or apostrophes inside a value as typographic quotes (“ ” ‘ ’), never straight quotes (" '). A value that starts with a straight quote is parsed as a YAML quoted string, so text after the closing quote breaks the frontmatter. Straight quotes used as YAML syntax are fine, e.g. `okf_version: "0.2"`, or wrapping a value that contains a colon followed by a space in double quotes (which you must also do, since an unquoted colon-space inside a value is a YAML error).
+
+## Asking me questions
+
+- When you ask me a question with a choice of answers (e.g. "Which would you like to start with?"), use the question interface (the `AskUserQuestion` tool), not a question at the end of a message. Open questions that don't have a choice of answers can stay in prose.
+
+## Numbered lists of issues
+
+- Never renumber a list of gaps, problems, questions or similar items when some are resolved or removed. Each item keeps its number for good, so I can refer to "problem №10" even after it's resolved. Give new items the next unused number, and mark resolved items as resolved (or move them to a "Resolved" section) with their original numbers.
+
+## About me
+
+- Where you need an identifier for me, such as `verified.by` in an OKF vault, use `human:owenblacker`.
+- Where you need my initials, use "OFB".
+
+## My vocabulary
+
+- "Doop" is a synonym for "dupe". It's my preferred short form of "duplicate" or "duplication" in diagrams (e.g. "de-doop process"), so don't treat it as a typo.
