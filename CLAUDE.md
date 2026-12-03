@@ -4,9 +4,10 @@
 
 - When work is ready, stage the files, but don't commit them. I'll commit them myself.
 - Never stage restricted or secret files (e.g. `.env`, credentials). If a project has its own rules about what not to stage, follow them.
-- Never use `gh` to access MoJ-internal repos or docs that aren't held on my local machine, and don't let agents you start do so either. Tell any agent that might go online about this rule when you brief it.
-- Whenever a suggested commit message changes (for example, because you've made further changes to staged work), give me the whole updated commit message, not just the lines to add or change.
+- Never use `gh` to access a non-public repository, or non-public documents that aren't held on my local machine, whoever owns them. With public repositories, use only read-only `gh` subcommands (such as `view`, `list`, `diff`, `status`, `search`, or `api` with `GET`), never ones that create, change, close, merge or delete anything. The same applies to agents you start: tell any agent that might go online about this rule when you brief it.
+- Always show a suggested commit message in full in your reply, in a code block. Saving it to a file for `git commit -F` as well is fine, but never instead. Whenever it changes (for example, because you've made further changes to staged work), give me the whole updated message, not just the lines to add or change.
 - I use signed commits. Never try to bypass or work around signing: no `--no-gpg-sign`, no `-c commit.gpgsign=false`, and no changes to signing config. If signing fails, stop, tell me, and leave the changes staged.
+- `git commit`, and ways of bypassing commit signing, are also blocked by deny rules in `~/.claude/settings.json`.
 
 ## Restrictions
 
@@ -20,6 +21,7 @@
 ## Asking me questions
 
 - When you ask me a question with a choice of answers (e.g. "Which would you like to start with?"), use the question interface (the `AskUserQuestion` tool), not a question at the end of a message. Open questions that don't have a choice of answers can stay in prose.
+- Ask one question per message. Don't tack follow-up questions onto it: keep them, and ask each one separately in a later message.
 
 ## Numbered lists of issues
 

@@ -2,5 +2,15 @@
   "spinnerVerbs": {
     "mode": "replace",
     "verbs": ["Thinking", "Processing"]
+  },
+  "permissions": {
+    "deny": [
+      "Bash(git commit *)",
+      "Bash(git -c *)",
+      "Bash(git * --no-gpg-sign*)",
+      "Bash(git config *gpgsign*)",
+      "Bash(git config *gpg.*)",
+      "Bash(git config *signingkey*)"
+    ]
   }
 }
