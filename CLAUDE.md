@@ -21,7 +21,7 @@
 ## Asking me questions
 
 - When you ask me a question with a choice of answers (e.g. "Which would you like to start with?"), use the question interface (the `AskUserQuestion` tool), not a question at the end of a message. Open questions that don't have a choice of answers can stay in prose.
-- Ask one question per message. Don't tack follow-up questions onto it: keep them, and ask each one separately in a later message.
+- Ask one question per message. Don't tack follow-up questions onto it: keep them, and ask each one separately in a later message. The exception is the `AskUserQuestion` tool: one call may hold several related questions, each in its own tab.
 
 ## Numbered lists of issues
 
@@ -35,3 +35,7 @@
 ## My vocabulary
 
 - "Doop" is a synonym for "dupe". It's my preferred short form of "duplicate" or "duplication" in diagrams (e.g. "de-doop process"), so don't treat it as a typo.
+
+## Spelling
+
+- Keep the diacritics that loanwords brought into English, such as façade, naïve and café, not facade, naive and cafe. This doesn't apply to words whose accent has mostly dropped out of English use, such as role or elite. Don't change quoted source text, identifiers such as class names (`UserFacade`), or path segments in citations.
