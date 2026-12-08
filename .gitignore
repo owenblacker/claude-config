@@ -8,7 +8,7 @@ session-env/
 sessions/
 shell-snapshots/
 skills/
-policy-limits.json.signature.json
-policy-limits.json.stamp.json
-remote-settings.json.signature.json
-remote-settings.json.synced-at
+telemetry/
+*.json.signature.json
+*.json.stamp.json
+*.synced-at
