@@ -12,3 +12,4 @@ telemetry/
 *.json.signature.json
 *.json.stamp.json
 *.synced-at
+.last-cleanup
