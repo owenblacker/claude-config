@@ -27,6 +27,11 @@
 
 - Never renumber a list of gaps, problems, questions or similar items when some are resolved or removed. Each item keeps its number for good, so I can refer to "problem №10" even after it's resolved. Give new items the next unused number, and mark resolved items as resolved (or move them to a "Resolved" section) with their original numbers.
 
+## Showing me diffs of Markdown
+
+- When you show me changes to a Markdown file, show them rendered, not as a source diff. Give each change as a numbered block: the old text as a blockquote, then "becomes", then the new text as a blockquote. Say "is removed" or "New …" for deletions and additions, and say which parts are unchanged.
+- If there are more than 10 change blocks, ask me how to proceed before showing them (for example, rendered blocks for some sections only, or a source diff).
+
 ## About me
 
 - Where you need an identifier for me, such as `verified.by` in an OKF vault, use `human:owenblacker`.
