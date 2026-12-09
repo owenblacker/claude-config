@@ -31,6 +31,7 @@
 
 - Write documents in the style of the [GOV.UK style guide](https://www.gov.uk/guidance/style-guide/a-to-z-of-gov-uk-style): plain English, active voice, sentence case for headings, no Latin abbreviations ("for example", not "e.g."), "and", not "&", and dates written as "8 December 2026" in prose.
 - Don't change existing documents just to bring them into line. Apply the style to text you write, and to existing text only when you're editing it anyway.
+- Exception: a bullet may be a bold label followed by up to 4 sentences (for example, `- **Why it matters:** …`), without asking me. A bullet longer than that needs my approval.
 - Where the style guide clashes with a project's own conventions, the project's conventions win for citations, identifiers, quoted source text, file names and machine-readable formats (such as ISO dates in frontmatter or citation tags).
 
 ## Showing me diffs of Markdown
