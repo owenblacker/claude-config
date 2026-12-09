@@ -27,6 +27,12 @@
 
 - Never renumber a list of gaps, problems, questions or similar items when some are resolved or removed. Each item keeps its number for good, so I can refer to "problem №10" even after it's resolved. Give new items the next unused number, and mark resolved items as resolved (or move them to a "Resolved" section) with their original numbers.
 
+## Writing style
+
+- Write documents in the style of the [GOV.UK style guide](https://www.gov.uk/guidance/style-guide/a-to-z-of-gov-uk-style): plain English, active voice, sentence case for headings, no Latin abbreviations ("for example", not "e.g."), "and", not "&", and dates written as "8 December 2026" in prose.
+- Don't change existing documents just to bring them into line. Apply the style to text you write, and to existing text only when you're editing it anyway.
+- Where the style guide clashes with a project's own conventions, the project's conventions win for citations, identifiers, quoted source text, file names and machine-readable formats (such as ISO dates in frontmatter or citation tags).
+
 ## Showing me diffs of Markdown
 
 - When you show me changes to a Markdown file, show them rendered, not as a source diff. Give each change as a numbered block: the old text as a blockquote, then "becomes", then the new text as a blockquote. Say "is removed" or "New …" for deletions and additions, and say which parts are unchanged.
