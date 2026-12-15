@@ -4,10 +4,12 @@ file-history/
 ide/
 plugins/
 projects/
+rm-guard/
 session-env/
 sessions/
 shell-snapshots/
 skills/
+state/
 telemetry/
 *.json.signature.json
 *.json.stamp.json
