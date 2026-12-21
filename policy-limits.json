@@ -1,5 +1,8 @@
 {
   "restrictions": {
+    "allow_product_feedback": {
+      "allowed": false
+    },
     "allow_remote_control": {
       "allowed": false
     },
@@ -13,6 +16,9 @@
       "allowed": false
     },
     "allow_computer_use": {
+      "allowed": false
+    },
+    "allow_mcp_events": {
       "allowed": false
     },
     "enforce_web_search_mcp_isolation": {
