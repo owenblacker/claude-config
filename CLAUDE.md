@@ -34,12 +34,15 @@
 - Write a date range within one month with an en dash and the month once, as "14–15 December" (or "14–15 December 2026"), not "14 to 15 December" or "14 December to 15 December". This applies to commit messages too.
 - Don't change existing documents just to bring them into line. Apply the style to text you write, and to existing text only when you're editing it anyway.
 - Exception: a bullet may be a bold label followed by up to 4 sentences (for example, `- **Why it matters:** …`), without asking me. A bullet longer than that needs my approval. The exception is for bullet items only: don't start a paragraph with a bold pseudo-heading. Use a real heading at the right level instead.
+- Exception: the passive voice is fine where the active voice would put a verb straight after a noun, so that it could be read as part of a noun pile. For example, write "decisions that are not recorded by an existing ADR", not "decisions no existing ADR records", where "records" could be read as a noun.
 - Where the style guide clashes with a project's own conventions, the project's conventions win for citations, identifiers, quoted source text, file names and machine-readable formats (such as ISO dates in frontmatter or citation tags).
 
 ## Showing me diffs of Markdown
 
 - When you show me changes to a Markdown file, show them rendered, not as a source diff. Give each change as a numbered block: the old text as a blockquote, then "becomes", then the new text as a blockquote. Say "is removed" or "New …" for deletions and additions, and say which parts are unchanged.
-- In the "becomes" blockquote, put in bold the parts that differ from the old text, so I can see the change at a glance. If the old text already uses bold, say so, so I can tell the original bold from the highlighting.
+- Put in bold the parts that differ between the 2 blockquotes, so I can see the change at a glance: in the old text, the words removed or replaced; in the new text, the words added or replacing them. If the old text already uses bold, say so, so I can tell the original bold from the highlighting.
+- Bold only the text that changed, never words that are the same before and after. Don't use bold in a block that is entirely new, since all of it is new.
+- Bold markup inside what Markdown counts as a word doesn't render, so put the bold on word boundaries. Leave punctuation attached to an unchanged word (such as a comma or full stop) outside the bold, and start the bold on the next changed word: "10.0" → "10.0. Also" is `10.0. **Also**`, and "YJP isn't" → "YJP, during an outage, isn't" is `YJP, **during an outage**, isn't`. If the change starts or ends mid-word, put the whole word in bold: "life" → "lifelong wellness" is `**lifelong wellness**`.
 - If there are more than 10 change blocks, ask me how to proceed before showing them (for example, rendered blocks for some sections only, or a source diff).
 
 ## About me
