@@ -39,6 +39,7 @@
 ## Showing me diffs of Markdown
 
 - When you show me changes to a Markdown file, show them rendered, not as a source diff. Give each change as a numbered block: the old text as a blockquote, then "becomes", then the new text as a blockquote. Say "is removed" or "New …" for deletions and additions, and say which parts are unchanged.
+- In the "becomes" blockquote, put in bold the parts that differ from the old text, so I can see the change at a glance. If the old text already uses bold, say so, so I can tell the original bold from the highlighting.
 - If there are more than 10 change blocks, ask me how to proceed before showing them (for example, rendered blocks for some sections only, or a source diff).
 
 ## About me
