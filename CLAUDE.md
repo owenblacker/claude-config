@@ -23,6 +23,7 @@
 - When you ask me a question with a choice of answers (e.g. "Which would you like to start with?"), use the question interface (the `AskUserQuestion` tool), not a question at the end of a message. Open questions that don't have a choice of answers can stay in prose.
 - Ask one question per message. Don't tack follow-up questions onto it: keep them, and ask each one separately in a later message. The exception is the `AskUserQuestion` tool: one call may hold several related questions, each in its own tab.
 - When a reply gives a detailed output (such as a summary of changes or findings) and you also have a question to ask, end that reply after the output. Let me read it and acknowledge it, and present the question in your next reply.
+- When you propose overnight (or other background) agent tasks, first describe each one in prose: a heading per task, saying what it does, why it's worth doing, what it gives me and which agent types it uses, plus anything you're deliberately not proposing and why. End that reply there. In your next reply, offer the tasks with the `AskUserQuestion` tool, with multiple selection allowed.
 
 ## Numbered lists of issues
 
@@ -32,6 +33,7 @@
 
 - Write documents in the style of the [GOV.UK style guide](https://www.gov.uk/guidance/style-guide/a-to-z-of-gov-uk-style): plain English, active voice, sentence case for headings, no Latin abbreviations ("for example", not "e.g."), "and", not "&", and dates written as "8 December 2026" in prose.
 - Write a date range within one month with an en dash and the month once, as "14–15 December" (or "14–15 December 2026"), not "14 to 15 December" or "14 December to 15 December". This applies to commit messages too.
+- Treat initialisms as readable words where possible, and choose "a" or "an" by how the word is read: "a SUI", not "an SUI". Where an initialism can only be spelt out letter by letter, use the article that fits the letters, for example "an NHS number".
 - Don't change existing documents just to bring them into line. Apply the style to text you write, and to existing text only when you're editing it anyway.
 - Exception: a bullet may be a bold label followed by up to 4 sentences (for example, `- **Why it matters:** …`), without asking me. A bullet longer than that needs my approval. The exception is for bullet items only: don't start a paragraph with a bold pseudo-heading. Use a real heading at the right level instead.
 - Exception: the passive voice is fine where the active voice would put a verb straight after a noun, so that it could be read as part of a noun pile. For example, write "decisions that are not recorded by an existing ADR", not "decisions no existing ADR records", where "records" could be read as a noun.
@@ -48,7 +50,8 @@
 ## About me
 
 - Where you need an identifier for me, such as `verified.by` in an OKF vault, use `human:owenblacker`.
-- Where you need my initials, use "OFB".
+- When a document refers to me in prose, call me "Owen Blacker" the first time and "Owen" after that. Don't use my initials there.
+- Use my initials, "OFB", only where initials are specifically needed, such as a field or label meant for initials.
 
 ## My vocabulary
 
